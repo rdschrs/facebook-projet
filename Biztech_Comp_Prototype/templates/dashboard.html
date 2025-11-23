@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<head>
+    <title>RA Dashboard</title>
+    <link rel="stylesheet" href="https://unpkg.com/mvp.css">
+</head>
+<body>
+    <header><h1>🛠️ RA Event Creator</h1></header>
+    <main>
+        <form method="POST">
+            <label>Event Title (Tip: Add [FREE] or [$5] if applicable)</label>
+            <input type="text" name="title" required placeholder="e.g. [Free] Pizza Night">
+            
+            <label>Location</label>
+            <input type="text" name="location" required>
+            
+            <label>Category / Audience</label>
+            <select name="category" required>
+                <option value="FirstYear">🐣 First Year / Residence</option>
+                <option value="Club">♣️ Club Event</option>
+                <option value="Social">🎉 Social & Parties</option>
+                <option value="Active">⚽ Sports & Outdoors</option>
+                <option value="Academic">🧠 Career & Study</option>
+                <option value="Creative">🎨 Arts & Chill</option>
+            </select>
+
+            <label>Date & Time</label>
+            <input type="datetime-local" name="date_time" required>
+            
+            <label>Description</label>
+            <textarea name="description"></textarea>
+            
+            <button type="submit">Publish Event</button>
+        </form>
+        <a href="/">Back to Home</a>
+    </main>
+</body>
